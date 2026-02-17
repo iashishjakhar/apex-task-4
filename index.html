@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 4 - Full Project Implementation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+<header>
+    <h1>Full Project Implementation</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#todo">To-Do</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a web developer skilled in HTML, CSS, and JavaScript.</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>My Projects</h2>
+    <ul>
+        <li>Responsive Website</li>
+        <li>JavaScript Quiz App</li>
+        <li>API Based Weather App</li>
+    </ul>
+</section>
+
+<!-- TO-DO LIST -->
+<section id="todo">
+    <h2>To-Do List (Saved in Local Storage)</h2>
+    <input type="text" id="taskInput" placeholder="Enter new task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+</section>
+
+<!-- PRODUCT LIST -->
+<section id="products">
+    <h2>Product Listing</h2>
+
+    <select id="filterCategory" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+    </select>
+
+    <select id="sortOption" onchange="sortProducts()">
+        <option value="default">Sort By</option>
+        <option value="priceLow">Price: Low to High</option>
+        <option value="priceHigh">Price: High to Low</option>
+    </select>
+
+    <div id="productContainer"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: example@email.com</p>
+</section>
+
+<script src="script4.js"></script>
+</body>
+</html>
